@@ -1,0 +1,1506 @@
+{
+  "run": {
+    "date": "2026-10-18 23:21",
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "reranker_model": null,
+    "llm": null,
+    "judge": null,
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "k": 5
+  },
+  "results": [
+    {
+      "name": "vector",
+      "in_scope": [
+        {
+          "question_id": "anssi-01",
+          "retrieved": [
+            {
+              "chunk_id": 169,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 7,
+              "page_end": 9
+            },
+            {
+              "chunk_id": 129,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 1,
+              "page_end": 5
+            },
+            {
+              "chunk_id": 163,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 69,
+              "page_end": 72
+            },
+            {
+              "chunk_id": 132,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 8,
+              "page_end": 11
+            },
+            {
+              "chunk_id": 162,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 68,
+              "page_end": 69
+            }
+          ],
+          "relevant_rank": 2,
+          "generation": null
+        },
+        {
+          "question_id": "anssi-02",
+          "retrieved": [
+            {
+              "chunk_id": 141,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 25,
+              "page_end": 27
+            },
+            {
+              "chunk_id": 148,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 37,
+              "page_end": 40
+            },
+            {
+              "chunk_id": 181,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 18,
+              "page_end": 18
+            },
+            {
+              "chunk_id": 140,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 24,
+              "page_end": 25
+            },
+            {
+              "chunk_id": 149,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 39,
+              "page_end": 41
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "anssi-03",
+          "retrieved": [
+            {
+              "chunk_id": 163,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 69,
+              "page_end": 72
+            },
+            {
+              "chunk_id": 130,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 4,
+              "page_end": 7
+            },
+            {
+              "chunk_id": 169,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 7,
+              "page_end": 9
+            },
+            {
+              "chunk_id": 224,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 56,
+              "page_end": 57
+            },
+            {
+              "chunk_id": 187,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 22,
+              "page_end": 24
+            }
+          ],
+          "relevant_rank": null,
+          "generation": null
+        },
+        {
+          "question_id": "anssi-04",
+          "retrieved": [
+            {
+              "chunk_id": 206,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 40,
+              "page_end": 42
+            },
+            {
+              "chunk_id": 205,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 40,
+              "page_end": 41
+            },
+            {
+              "chunk_id": 163,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 69,
+              "page_end": 72
+            },
+            {
+              "chunk_id": 182,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 18,
+              "page_end": 19
+            },
+            {
+              "chunk_id": 155,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 51,
+              "page_end": 53
+            }
+          ],
+          "relevant_rank": 5,
+          "generation": null
+        },
+        {
+          "question_id": "anssi-05",
+          "retrieved": [
+            {
+              "chunk_id": 194,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 28,
+              "page_end": 29
+            },
+            {
+              "chunk_id": 169,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 7,
+              "page_end": 9
+            },
+            {
+              "chunk_id": 188,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 24,
+              "page_end": 24
+            },
+            {
+              "chunk_id": 129,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 1,
+              "page_end": 5
+            },
+            {
+              "chunk_id": 154,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 49,
+              "page_end": 51
+            }
+          ],
+          "relevant_rank": null,
+          "generation": null
+        },
+        {
+          "question_id": "anssi-06",
+          "retrieved": [
+            {
+              "chunk_id": 187,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 22,
+              "page_end": 24
+            },
+            {
+              "chunk_id": 163,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 69,
+              "page_end": 72
+            },
+            {
+              "chunk_id": 143,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 29,
+              "page_end": 31
+            },
+            {
+              "chunk_id": 162,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 68,
+              "page_end": 69
+            },
+            {
+              "chunk_id": 186,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 22,
+              "page_end": 23
+            }
+          ],
+          "relevant_rank": 3,
+          "generation": null
+        },
+        {
+          "question_id": "anssi-07",
+          "retrieved": [
+            {
+              "chunk_id": 163,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 69,
+              "page_end": 72
+            },
+            {
+              "chunk_id": 132,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 8,
+              "page_end": 11
+            },
+            {
+              "chunk_id": 224,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 56,
+              "page_end": 57
+            },
+            {
+              "chunk_id": 210,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 44,
+              "page_end": 44
+            },
+            {
+              "chunk_id": 130,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 4,
+              "page_end": 7
+            }
+          ],
+          "relevant_rank": null,
+          "generation": null
+        },
+        {
+          "question_id": "cnil-01",
+          "retrieved": [
+            {
+              "chunk_id": 178,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 14,
+              "page_end": 15
+            },
+            {
+              "chunk_id": 176,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 13,
+              "page_end": 14
+            },
+            {
+              "chunk_id": 177,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 14,
+              "page_end": 15
+            },
+            {
+              "chunk_id": 175,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 13,
+              "page_end": 13
+            },
+            {
+              "chunk_id": 206,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 40,
+              "page_end": 42
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "cnil-02",
+          "retrieved": [
+            {
+              "chunk_id": 178,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 14,
+              "page_end": 15
+            },
+            {
+              "chunk_id": 175,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 13,
+              "page_end": 13
+            },
+            {
+              "chunk_id": 176,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 13,
+              "page_end": 14
+            },
+            {
+              "chunk_id": 195,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 28,
+              "page_end": 29
+            },
+            {
+              "chunk_id": 179,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 15,
+              "page_end": 16
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "cnil-03",
+          "retrieved": [
+            {
+              "chunk_id": 211,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 44,
+              "page_end": 47
+            },
+            {
+              "chunk_id": 210,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 44,
+              "page_end": 44
+            },
+            {
+              "chunk_id": 166,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 4,
+              "page_end": 5
+            },
+            {
+              "chunk_id": 215,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 49,
+              "page_end": 49
+            },
+            {
+              "chunk_id": 195,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 28,
+              "page_end": 29
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "cnil-04",
+          "retrieved": [
+            {
+              "chunk_id": 206,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 40,
+              "page_end": 42
+            },
+            {
+              "chunk_id": 195,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 28,
+              "page_end": 29
+            },
+            {
+              "chunk_id": 205,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 40,
+              "page_end": 41
+            },
+            {
+              "chunk_id": 209,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 43,
+              "page_end": 44
+            },
+            {
+              "chunk_id": 211,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 44,
+              "page_end": 47
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "cnil-05",
+          "retrieved": [
+            {
+              "chunk_id": 207,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 42,
+              "page_end": 42
+            },
+            {
+              "chunk_id": 208,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 42,
+              "page_end": 43
+            },
+            {
+              "chunk_id": 155,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 51,
+              "page_end": 53
+            },
+            {
+              "chunk_id": 231,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 62,
+              "page_end": 64
+            },
+            {
+              "chunk_id": 188,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 24,
+              "page_end": 24
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "cnil-06",
+          "retrieved": [
+            {
+              "chunk_id": 178,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 14,
+              "page_end": 15
+            },
+            {
+              "chunk_id": 185,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 20,
+              "page_end": 22
+            },
+            {
+              "chunk_id": 206,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 40,
+              "page_end": 42
+            },
+            {
+              "chunk_id": 175,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 13,
+              "page_end": 13
+            },
+            {
+              "chunk_id": 176,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 13,
+              "page_end": 14
+            }
+          ],
+          "relevant_rank": null,
+          "generation": null
+        },
+        {
+          "question_id": "cnil-07",
+          "retrieved": [
+            {
+              "chunk_id": 221,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 54,
+              "page_end": 55
+            },
+            {
+              "chunk_id": 178,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 14,
+              "page_end": 15
+            },
+            {
+              "chunk_id": 179,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 15,
+              "page_end": 16
+            },
+            {
+              "chunk_id": 227,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 58,
+              "page_end": 59
+            },
+            {
+              "chunk_id": 229,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 59,
+              "page_end": 61
+            }
+          ],
+          "relevant_rank": 3,
+          "generation": null
+        },
+        {
+          "question_id": "attention-01",
+          "retrieved": [
+            {
+              "chunk_id": 235,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 2,
+              "page_end": 3
+            },
+            {
+              "chunk_id": 233,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 1,
+              "page_end": 2
+            },
+            {
+              "chunk_id": 238,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 5,
+              "page_end": 6
+            },
+            {
+              "chunk_id": 246,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 9,
+              "page_end": 10
+            },
+            {
+              "chunk_id": 242,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 7,
+              "page_end": 8
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "attention-02",
+          "retrieved": [
+            {
+              "chunk_id": 236,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 3,
+              "page_end": 4
+            },
+            {
+              "chunk_id": 237,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 4,
+              "page_end": 5
+            },
+            {
+              "chunk_id": 238,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 5,
+              "page_end": 6
+            },
+            {
+              "chunk_id": 239,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 6,
+              "page_end": 6
+            },
+            {
+              "chunk_id": 245,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 9,
+              "page_end": 10
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "attention-03",
+          "retrieved": [
+            {
+              "chunk_id": 244,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 8,
+              "page_end": 9
+            },
+            {
+              "chunk_id": 237,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 4,
+              "page_end": 5
+            },
+            {
+              "chunk_id": 234,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 2,
+              "page_end": 2
+            },
+            {
+              "chunk_id": 235,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 2,
+              "page_end": 3
+            },
+            {
+              "chunk_id": 232,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 1,
+              "page_end": 1
+            }
+          ],
+          "relevant_rank": 2,
+          "generation": null
+        },
+        {
+          "question_id": "attention-04",
+          "retrieved": [
+            {
+              "chunk_id": 235,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 2,
+              "page_end": 3
+            },
+            {
+              "chunk_id": 238,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 5,
+              "page_end": 6
+            },
+            {
+              "chunk_id": 244,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 8,
+              "page_end": 9
+            },
+            {
+              "chunk_id": 247,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 10,
+              "page_end": 11
+            },
+            {
+              "chunk_id": 243,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 8,
+              "page_end": 8
+            }
+          ],
+          "relevant_rank": 2,
+          "generation": null
+        },
+        {
+          "question_id": "attention-05",
+          "retrieved": [
+            {
+              "chunk_id": 242,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 7,
+              "page_end": 8
+            },
+            {
+              "chunk_id": 243,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 8,
+              "page_end": 8
+            },
+            {
+              "chunk_id": 232,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 1,
+              "page_end": 1
+            },
+            {
+              "chunk_id": 244,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 8,
+              "page_end": 9
+            },
+            {
+              "chunk_id": 246,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 9,
+              "page_end": 10
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "attention-06",
+          "retrieved": [
+            {
+              "chunk_id": 243,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 8,
+              "page_end": 8
+            },
+            {
+              "chunk_id": 232,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 1,
+              "page_end": 1
+            },
+            {
+              "chunk_id": 242,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 7,
+              "page_end": 8
+            },
+            {
+              "chunk_id": 244,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 8,
+              "page_end": 9
+            },
+            {
+              "chunk_id": 246,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 9,
+              "page_end": 10
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        }
+      ],
+      "out_of_scope": []
+    },
+    {
+      "name": "hybrid",
+      "in_scope": [
+        {
+          "question_id": "anssi-01",
+          "retrieved": [
+            {
+              "chunk_id": 129,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 1,
+              "page_end": 5
+            },
+            {
+              "chunk_id": 132,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 8,
+              "page_end": 11
+            },
+            {
+              "chunk_id": 140,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 24,
+              "page_end": 25
+            },
+            {
+              "chunk_id": 169,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 7,
+              "page_end": 9
+            },
+            {
+              "chunk_id": 145,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 32,
+              "page_end": 34
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "anssi-02",
+          "retrieved": [
+            {
+              "chunk_id": 141,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 25,
+              "page_end": 27
+            },
+            {
+              "chunk_id": 149,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 39,
+              "page_end": 41
+            },
+            {
+              "chunk_id": 148,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 37,
+              "page_end": 40
+            },
+            {
+              "chunk_id": 140,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 24,
+              "page_end": 25
+            },
+            {
+              "chunk_id": 129,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 1,
+              "page_end": 5
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "anssi-03",
+          "retrieved": [
+            {
+              "chunk_id": 140,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 24,
+              "page_end": 25
+            },
+            {
+              "chunk_id": 153,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 46,
+              "page_end": 49
+            },
+            {
+              "chunk_id": 149,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 39,
+              "page_end": 41
+            },
+            {
+              "chunk_id": 182,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 18,
+              "page_end": 19
+            },
+            {
+              "chunk_id": 205,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 40,
+              "page_end": 41
+            }
+          ],
+          "relevant_rank": 2,
+          "generation": null
+        },
+        {
+          "question_id": "anssi-04",
+          "retrieved": [
+            {
+              "chunk_id": 206,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 40,
+              "page_end": 42
+            },
+            {
+              "chunk_id": 205,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 40,
+              "page_end": 41
+            },
+            {
+              "chunk_id": 155,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 51,
+              "page_end": 53
+            },
+            {
+              "chunk_id": 158,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 56,
+              "page_end": 58
+            },
+            {
+              "chunk_id": 154,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 49,
+              "page_end": 51
+            }
+          ],
+          "relevant_rank": 3,
+          "generation": null
+        },
+        {
+          "question_id": "anssi-05",
+          "retrieved": [
+            {
+              "chunk_id": 131,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 7,
+              "page_end": 8
+            },
+            {
+              "chunk_id": 142,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 27,
+              "page_end": 29
+            },
+            {
+              "chunk_id": 197,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 29,
+              "page_end": 30
+            },
+            {
+              "chunk_id": 170,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 7,
+              "page_end": 9
+            },
+            {
+              "chunk_id": 146,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 34,
+              "page_end": 36
+            }
+          ],
+          "relevant_rank": null,
+          "generation": null
+        },
+        {
+          "question_id": "anssi-06",
+          "retrieved": [
+            {
+              "chunk_id": 143,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 29,
+              "page_end": 31
+            },
+            {
+              "chunk_id": 187,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 22,
+              "page_end": 24
+            },
+            {
+              "chunk_id": 162,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 68,
+              "page_end": 69
+            },
+            {
+              "chunk_id": 186,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 22,
+              "page_end": 23
+            },
+            {
+              "chunk_id": 161,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 64,
+              "page_end": 68
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "anssi-07",
+          "retrieved": [
+            {
+              "chunk_id": 159,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 58,
+              "page_end": 60
+            },
+            {
+              "chunk_id": 210,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 44,
+              "page_end": 44
+            },
+            {
+              "chunk_id": 216,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 49,
+              "page_end": 50
+            },
+            {
+              "chunk_id": 224,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 56,
+              "page_end": 57
+            },
+            {
+              "chunk_id": 158,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 56,
+              "page_end": 58
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "cnil-01",
+          "retrieved": [
+            {
+              "chunk_id": 178,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 14,
+              "page_end": 15
+            },
+            {
+              "chunk_id": 176,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 13,
+              "page_end": 14
+            },
+            {
+              "chunk_id": 177,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 14,
+              "page_end": 15
+            },
+            {
+              "chunk_id": 206,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 40,
+              "page_end": 42
+            },
+            {
+              "chunk_id": 175,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 13,
+              "page_end": 13
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "cnil-02",
+          "retrieved": [
+            {
+              "chunk_id": 178,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 14,
+              "page_end": 15
+            },
+            {
+              "chunk_id": 175,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 13,
+              "page_end": 13
+            },
+            {
+              "chunk_id": 176,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 13,
+              "page_end": 14
+            },
+            {
+              "chunk_id": 229,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 59,
+              "page_end": 61
+            },
+            {
+              "chunk_id": 179,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 15,
+              "page_end": 16
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "cnil-03",
+          "retrieved": [
+            {
+              "chunk_id": 210,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 44,
+              "page_end": 44
+            },
+            {
+              "chunk_id": 211,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 44,
+              "page_end": 47
+            },
+            {
+              "chunk_id": 201,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 35,
+              "page_end": 36
+            },
+            {
+              "chunk_id": 164,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 1,
+              "page_end": 3
+            },
+            {
+              "chunk_id": 215,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 49,
+              "page_end": 49
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "cnil-04",
+          "retrieved": [
+            {
+              "chunk_id": 206,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 40,
+              "page_end": 42
+            },
+            {
+              "chunk_id": 205,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 40,
+              "page_end": 41
+            },
+            {
+              "chunk_id": 195,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 28,
+              "page_end": 29
+            },
+            {
+              "chunk_id": 211,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 44,
+              "page_end": 47
+            },
+            {
+              "chunk_id": 155,
+              "filename": "anssi-guide-hygiene-informatique.pdf",
+              "page_start": 51,
+              "page_end": 53
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "cnil-05",
+          "retrieved": [
+            {
+              "chunk_id": 207,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 42,
+              "page_end": 42
+            },
+            {
+              "chunk_id": 166,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 4,
+              "page_end": 5
+            },
+            {
+              "chunk_id": 208,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 42,
+              "page_end": 43
+            },
+            {
+              "chunk_id": 170,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 7,
+              "page_end": 9
+            },
+            {
+              "chunk_id": 231,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 62,
+              "page_end": 64
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "cnil-06",
+          "retrieved": [
+            {
+              "chunk_id": 178,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 14,
+              "page_end": 15
+            },
+            {
+              "chunk_id": 179,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 15,
+              "page_end": 16
+            },
+            {
+              "chunk_id": 175,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 13,
+              "page_end": 13
+            },
+            {
+              "chunk_id": 206,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 40,
+              "page_end": 42
+            },
+            {
+              "chunk_id": 176,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 13,
+              "page_end": 14
+            }
+          ],
+          "relevant_rank": null,
+          "generation": null
+        },
+        {
+          "question_id": "cnil-07",
+          "retrieved": [
+            {
+              "chunk_id": 229,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 59,
+              "page_end": 61
+            },
+            {
+              "chunk_id": 179,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 15,
+              "page_end": 16
+            },
+            {
+              "chunk_id": 178,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 14,
+              "page_end": 15
+            },
+            {
+              "chunk_id": 206,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 40,
+              "page_end": 42
+            },
+            {
+              "chunk_id": 164,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 1,
+              "page_end": 3
+            }
+          ],
+          "relevant_rank": 2,
+          "generation": null
+        },
+        {
+          "question_id": "attention-01",
+          "retrieved": [
+            {
+              "chunk_id": 235,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 2,
+              "page_end": 3
+            },
+            {
+              "chunk_id": 238,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 5,
+              "page_end": 6
+            },
+            {
+              "chunk_id": 246,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 9,
+              "page_end": 10
+            },
+            {
+              "chunk_id": 240,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 6,
+              "page_end": 7
+            },
+            {
+              "chunk_id": 237,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 4,
+              "page_end": 5
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "attention-02",
+          "retrieved": [
+            {
+              "chunk_id": 236,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 3,
+              "page_end": 4
+            },
+            {
+              "chunk_id": 238,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 5,
+              "page_end": 6
+            },
+            {
+              "chunk_id": 237,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 4,
+              "page_end": 5
+            },
+            {
+              "chunk_id": 245,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 9,
+              "page_end": 10
+            },
+            {
+              "chunk_id": 233,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 1,
+              "page_end": 2
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "attention-03",
+          "retrieved": [
+            {
+              "chunk_id": 237,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 4,
+              "page_end": 5
+            },
+            {
+              "chunk_id": 244,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 8,
+              "page_end": 9
+            },
+            {
+              "chunk_id": 235,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 2,
+              "page_end": 3
+            },
+            {
+              "chunk_id": 234,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 2,
+              "page_end": 2
+            },
+            {
+              "chunk_id": 238,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 5,
+              "page_end": 6
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "attention-04",
+          "retrieved": [
+            {
+              "chunk_id": 235,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 2,
+              "page_end": 3
+            },
+            {
+              "chunk_id": 238,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 5,
+              "page_end": 6
+            },
+            {
+              "chunk_id": 244,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 8,
+              "page_end": 9
+            },
+            {
+              "chunk_id": 186,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 22,
+              "page_end": 23
+            },
+            {
+              "chunk_id": 237,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 4,
+              "page_end": 5
+            }
+          ],
+          "relevant_rank": 2,
+          "generation": null
+        },
+        {
+          "question_id": "attention-05",
+          "retrieved": [
+            {
+              "chunk_id": 242,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 7,
+              "page_end": 8
+            },
+            {
+              "chunk_id": 226,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 57,
+              "page_end": 58
+            },
+            {
+              "chunk_id": 188,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 24,
+              "page_end": 24
+            },
+            {
+              "chunk_id": 177,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 14,
+              "page_end": 15
+            },
+            {
+              "chunk_id": 229,
+              "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+              "page_start": 59,
+              "page_end": 61
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        },
+        {
+          "question_id": "attention-06",
+          "retrieved": [
+            {
+              "chunk_id": 243,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 8,
+              "page_end": 8
+            },
+            {
+              "chunk_id": 232,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 1,
+              "page_end": 1
+            },
+            {
+              "chunk_id": 242,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 7,
+              "page_end": 8
+            },
+            {
+              "chunk_id": 246,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 9,
+              "page_end": 10
+            },
+            {
+              "chunk_id": 247,
+              "filename": "attention-is-all-you-need.pdf",
+              "page_start": 10,
+              "page_end": 11
+            }
+          ],
+          "relevant_rank": 1,
+          "generation": null
+        }
+      ],
+      "out_of_scope": []
+    }
+  ]
+}

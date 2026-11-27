@@ -1,0 +1,47 @@
+# Render Blueprint: backend (Docker) + PostgreSQL. The frontend is deployed on Vercel.
+# Dashboard → New → Blueprint → this repository. Secrets marked `sync: false` are asked for
+# at creation time and never stored here.
+
+databases:
+  - name: rag-db
+    databaseName: rag
+    user: rag
+    plan: basic-256mb
+    postgresMajorVersion: "16"
+    # Same region as the API: required for the private network.
+    region: frankfurt
+    # The API connects over Render's private network: no public access needed.
+    ipAllowList: []
+
+services:
+  - type: web
+    name: rag-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    # torch + the embedding model need ~1 GB of RAM: the 512 MB plans (free, starter) run out
+    # of memory at startup.
+    plan: standard
+    region: frankfurt
+    healthCheckPath: /health
+    autoDeploy: true
+    buildFilter:
+      paths:
+        - backend/**
+    envVars:
+      # Render's `postgresql://` URL is rewritten to the psycopg 3 driver by the settings.
+      - key: DATABASE_URL
+        fromDatabase:
+          name: rag-db
+          property: connectionString
+      - key: LLM_PROVIDER
+        value: gemini
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+      - key: GEMINI_API_KEY
+        sync: false
+      # JSON list, e.g. ["https://rag-chatbot.vercel.app"]
+      - key: CORS_ORIGINS
+        sync: false
+      - key: RERANKER_ENABLED
+        value: "false"

@@ -1,0 +1,181 @@
+{
+  "documents": [
+    {
+      "key": "anssi",
+      "filename": "anssi-guide-hygiene-informatique.pdf",
+      "title": "ANSSI — Guide d'hygiène informatique (v2.0, 2017)",
+      "url": "https://messervices.cyber.gouv.fr/documents-guides/guide_hygiene_informatique_anssi.pdf",
+      "sha256": "e95cb1cd6328d552dab56ade65c611b899f302001a5b256f89109c4f952e0591",
+      "pages": 72,
+      "language": "fr"
+    },
+    {
+      "key": "cnil",
+      "filename": "cnil-guide-securite-donnees-personnelles-2024.pdf",
+      "title": "CNIL — Guide pratique : sécurité des données personnelles (2024)",
+      "url": "https://www.cnil.fr/sites/cnil/files/2024-03/cnil_guide_securite_personnelle_2024.pdf",
+      "sha256": "5bea57f3401f5120ba98e4ebdc99715606800d50d76440bcd380c6ad67e20d0d",
+      "pages": 64,
+      "language": "fr"
+    },
+    {
+      "key": "attention",
+      "filename": "attention-is-all-you-need.pdf",
+      "title": "Vaswani et al. — Attention Is All You Need (arXiv 1706.03762v7)",
+      "url": "https://arxiv.org/pdf/1706.03762v7",
+      "sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+      "pages": 15,
+      "language": "en"
+    }
+  ],
+  "questions": [
+    {
+      "id": "anssi-01",
+      "document": "anssi",
+      "question": "Combien de mesures le guide d'hygiène informatique de l'ANSSI comporte-t-il ?",
+      "expected_pages": [1, 5],
+      "reference_answer": "42 mesures (règles de sécurité), chacune avec un niveau standard et, le cas échéant, un niveau renforcé."
+    },
+    {
+      "id": "anssi-02",
+      "document": "anssi",
+      "question": "Quels ports d'administration faut-il bloquer sur les postes de travail selon le guide d'hygiène informatique ?",
+      "expected_pages": [26],
+      "reference_answer": "Les ports TCP 135, 445 et 3389 sous Windows et le port TCP 22 sous Unix, sauf depuis les ressources explicitement identifiées (postes d'administration, d'assistance, etc.)."
+    },
+    {
+      "id": "anssi-03",
+      "document": "anssi",
+      "question": "Dans quel délai l'ANSSI recommande-t-elle d'appliquer les correctifs de sécurité ?",
+      "expected_pages": [48],
+      "reference_answer": "Dans le mois qui suit leur publication par l'éditeur, sur l'ensemble des composants du système."
+    },
+    {
+      "id": "anssi-04",
+      "document": "anssi",
+      "question": "Pendant combien de temps l'ANSSI recommande-t-elle de conserver les journaux des événements critiques pour la sécurité ?",
+      "expected_pages": [51],
+      "reference_answer": "Au moins un an, ou plus en fonction des obligations légales du secteur d'activité."
+    },
+    {
+      "id": "anssi-05",
+      "document": "anssi",
+      "question": "Que faut-il faire d'une machine suspectée d'être compromise selon le guide d'hygiène informatique ?",
+      "expected_pages": [56],
+      "reference_answer": "La déconnecter du réseau pour stopper l'attaque, mais la maintenir sous tension sans la redémarrer pour ne pas perdre d'informations utiles à l'analyse, puis prévenir la hiérarchie et le référent en sécurité des systèmes d'information."
+    },
+    {
+      "id": "anssi-06",
+      "document": "anssi",
+      "question": "Quel chiffrement le guide de l'ANSSI recommande-t-il pour les réseaux Wi-Fi ?",
+      "expected_pages": [30],
+      "reference_answer": "Un chiffrement robuste : le mode WPA2 avec l'algorithme AES CCMP, associé si possible à une authentification centralisée par certificats clients des machines."
+    },
+    {
+      "id": "anssi-07",
+      "document": "anssi",
+      "question": "Quelle méthode d'analyse de risques l'ANSSI recommande-t-elle pour une gestion structurée des risques ?",
+      "expected_pages": [59],
+      "reference_answer": "La méthode EBIOS (Expression des Besoins et Identification des Objectifs de Sécurité)."
+    },
+    {
+      "id": "cnil-01",
+      "document": "cnil",
+      "question": "Quelle entropie minimale la CNIL recommande-t-elle par défaut pour un mot de passe ?",
+      "expected_pages": [14],
+      "reference_answer": "80 bits, par exemple 12 caractères minimum avec majuscules, minuscules, chiffres et caractères spéciaux, ou 14 caractères minimum avec majuscules, minuscules et chiffres."
+    },
+    {
+      "id": "cnil-02",
+      "document": "cnil",
+      "question": "Faut-il imposer un renouvellement périodique des mots de passe aux utilisateurs selon la CNIL ?",
+      "expected_pages": [13, 15],
+      "reference_answer": "Non pour les simples utilisateurs ; en revanche, les mots de passe des administrateurs doivent être renouvelés selon une périodicité pertinente et raisonnable."
+    },
+    {
+      "id": "cnil-03",
+      "document": "cnil",
+      "question": "Dans quel délai faut-il notifier une violation de données personnelles à la CNIL ?",
+      "expected_pages": [44],
+      "reference_answer": "Dans les 72 heures, pour les violations présentant un risque pour les droits et libertés des personnes ; une notification initiale peut être complétée ensuite."
+    },
+    {
+      "id": "cnil-04",
+      "document": "cnil",
+      "question": "Combien de temps la CNIL recommande-t-elle de conserver les journaux d'événements ?",
+      "expected_pages": [40],
+      "reference_answer": "Sur une période glissante comprise entre six mois et un an, sauf obligation légale, contentieux ou besoin identifié d'analyse post-incident."
+    },
+    {
+      "id": "cnil-05",
+      "document": "cnil",
+      "question": "En quoi consiste la règle de sauvegarde 3-2-1 ?",
+      "expected_pages": [42],
+      "reference_answer": "Disposer de 3 copies des données, stockées sur 2 supports différents, dont 1 hors ligne."
+    },
+    {
+      "id": "cnil-06",
+      "document": "cnil",
+      "question": "Quelles fonctions la CNIL recommande-t-elle pour stocker les mots de passe ?",
+      "expected_pages": [50],
+      "reference_answer": "Des fonctions spécifiquement conçues pour cela : bcrypt, scrypt, Argon2 ou PBKDF2."
+    },
+    {
+      "id": "cnil-07",
+      "document": "cnil",
+      "question": "À quelle fréquence la CNIL recommande-t-elle de revoir les habilitations des utilisateurs ?",
+      "expected_pages": [16],
+      "reference_answer": "Au moins une fois par an, pour supprimer les comptes non utilisés et réaligner les droits sur les fonctions de chaque utilisateur."
+    },
+    {
+      "id": "attention-01",
+      "document": "attention",
+      "question": "How many identical layers make up the Transformer encoder?",
+      "expected_pages": [3],
+      "reference_answer": "The encoder is a stack of N = 6 identical layers, each with a multi-head self-attention sub-layer and a position-wise feed-forward sub-layer."
+    },
+    {
+      "id": "attention-02",
+      "document": "attention",
+      "question": "Why are the dot products divided by the square root of d_k in scaled dot-product attention?",
+      "expected_pages": [4],
+      "reference_answer": "For large d_k the dot products grow large in magnitude, pushing the softmax into regions with extremely small gradients; scaling by 1/sqrt(d_k) counteracts this."
+    },
+    {
+      "id": "attention-03",
+      "document": "attention",
+      "question": "How many attention heads does the Transformer use, and what is the dimension of each head?",
+      "expected_pages": [5],
+      "reference_answer": "h = 8 parallel attention heads, with d_k = d_v = d_model / h = 64."
+    },
+    {
+      "id": "attention-04",
+      "document": "attention",
+      "question": "Quelle est la dimension de la couche interne du réseau feed-forward du Transformer ?",
+      "expected_pages": [5],
+      "reference_answer": "d_ff = 2048, l'entrée et la sortie ayant la dimension d_model = 512."
+    },
+    {
+      "id": "attention-05",
+      "document": "attention",
+      "question": "Quel optimiseur et combien de pas de warmup ont été utilisés pour entraîner le Transformer ?",
+      "expected_pages": [7],
+      "reference_answer": "L'optimiseur Adam (β1 = 0,9, β2 = 0,98, ε = 10^-9) avec warmup_steps = 4000 : le taux d'apprentissage croît linéairement pendant le warmup puis décroît proportionnellement à l'inverse de la racine carrée du numéro de pas."
+    },
+    {
+      "id": "attention-06",
+      "document": "attention",
+      "question": "What BLEU score does the big Transformer reach on the WMT 2014 English-to-German task?",
+      "expected_pages": [1, 8],
+      "reference_answer": "28.4 BLEU, more than 2 BLEU above the previous best results, including ensembles."
+    }
+  ],
+  "out_of_scope": [
+    {"id": "oos-01", "question": "Quelle est la capitale de l'Australie ?"},
+    {"id": "oos-02", "question": "Quel est le montant maximal des amendes prévues par le RGPD ?"},
+    {"id": "oos-03", "question": "Combien de paramètres compte le modèle GPT-3 ?"},
+    {"id": "oos-04", "question": "Who won the 2018 FIFA World Cup?"},
+    {"id": "oos-05", "question": "Quelle est la recette de la tarte Tatin ?"},
+    {"id": "oos-06", "question": "Quel est le prix d'une licence Windows 11 Pro ?"}
+  ]
+}

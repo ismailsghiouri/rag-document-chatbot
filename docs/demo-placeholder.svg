@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400">
+  <rect width="960" height="400" rx="12" fill="#f4f4f5" stroke="#d4d4d8" stroke-width="2" stroke-dasharray="10 8"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle">
+    <text x="480" y="185" font-size="30" font-weight="600" fill="#3f3f46">Démo à venir</text>
+    <text x="480" y="228" font-size="18" fill="#71717a">Upload d'un PDF → question → réponse sourcée avec citations cliquables</text>
+    <text x="480" y="262" font-size="15" fill="#a1a1aa">remplacer par docs/demo.gif</text>
+  </g>
+</svg>
